@@ -1,0 +1,14 @@
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\temperature-converter.GeneratedMSBuildEditorConfig.editorconfig
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\temperature-converter.AssemblyInfoInputs.cache
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\temperature-converter.AssemblyInfo.cs
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\temperature-converter.csproj.CoreCompileInputs.cache
+D:\проекты\C#-7\temperature-converter\bin\Debug\net9.0\temperature-converter.exe
+D:\проекты\C#-7\temperature-converter\bin\Debug\net9.0\temperature-converter.deps.json
+D:\проекты\C#-7\temperature-converter\bin\Debug\net9.0\temperature-converter.runtimeconfig.json
+D:\проекты\C#-7\temperature-converter\bin\Debug\net9.0\temperature-converter.dll
+D:\проекты\C#-7\temperature-converter\bin\Debug\net9.0\temperature-converter.pdb
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\temperature-converter.dll
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\refint\temperature-converter.dll
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\temperature-converter.pdb
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\temperature-converter.genruntimeconfig.cache
+D:\проекты\C#-7\temperature-converter\obj\Debug\net9.0\ref\temperature-converter.dll
